@@ -9,7 +9,7 @@ Skill de orquestração com nove papéis em `references/`, no formato aberto Age
 Com Node.js 22.20 ou superior disponível, execute:
 
 ```sh
-npx skills add LpxsBr/o-mago-orquestrador --skill o-mago-orquestrador
+npx skills add LpxsBr/o-mago-orquestrador-skill
 ```
 
 O CLI [`skills`](https://github.com/vercel-labs/skills) baixa a skill e pergunta em quais agentes instalar, sem adicionar dependências ao projeto. Por padrão, instala no projeto atual. Use `-g` para instalar no seu usuário, valendo em todos os projetos.
@@ -17,7 +17,7 @@ O CLI [`skills`](https://github.com/vercel-labs/skills) baixa a skill e pergunta
 Para selecionar agentes e pular as perguntas, use `-a` e `-y`:
 
 ```sh
-npx skills add LpxsBr/o-mago-orquestrador --skill o-mago-orquestrador -g -a claude-code codex gemini-cli github-copilot grok cursor -y
+npx skills add LpxsBr/o-mago-orquestrador-skill -g -a claude-code codex gemini-cli github-copilot grok cursor -y
 ```
 
 As opções de agente incluem `claude-code`, `codex`, `gemini-cli`, `github-copilot`, `grok` e `cursor`. Use `-a '*'` para todos. Para ver as skills disponíveis sem instalar, use `--list`.
@@ -27,7 +27,7 @@ As opções de agente incluem `claude-code`, `codex`, `gemini-cli`, `github-copi
 Com a pasta da skill em disco, informe o caminho no lugar do repositório:
 
 ```sh
-npx skills add ./o-mago-orquestrador -g -a claude-code codex
+npx skills add ./o-mago-orquestrador-skill -g -a claude-code codex
 ```
 
 Sem o CLI `skills`, use o instalador incluso. Ele só requer Node.js 16.7 ou superior:
